@@ -1,0 +1,58 @@
+{
+  "name": "Sagar Patel",
+  "headline": "B.Tech CSE '28 | Data Analyst & Full-Stack Software Engineering Intern",
+  "location": "Indore / Bankhedi (Narmadapuram), Madhya Pradesh, India",
+  "phone": "+91 9131459413",
+  "email": "sagarptl30303030@gmail.com",
+  "linkedin": "https://www.linkedin.com/in/sagar-patel-b9728b329",
+  "github": "https://github.com/6253365268469",
+  "education": {
+    "degree": "Bachelor of Technology (B.Tech) in Computer Science & Engineering",
+    "institution": "Indore Institute of Science and Technology (IIST), Indore",
+    "standing": "3rd Year (V Semester)",
+    "expected_graduation": "2028",
+    "cgpa": "8.0 / 10.0",
+    "enrollment_no": "0818CS241290"
+  },
+  "skills": {
+    "languages": ["Python", "SQL", "C++", "Java", "TypeScript", "JavaScript", "PHP", "HTML5", "CSS3"],
+    "data_analytics": ["Pandas", "NumPy", "MySQL", "PostgreSQL (Supabase)", "SQLite", "SQL DDL/DML", "Data Cleaning & EDA"],
+    "web_backend": ["React 19", "Node.js", "Express.js", "Tailwind CSS 4", "Vite", "REST APIs", "HTML5 Canvas"],
+    "cloud_tools": ["Firebase (Auth & Firestore)", "Supabase Storage", "Git", "GitHub", "MySQL Workbench", "Docker"]
+  },
+  "projects": [
+    {
+      "name": "AffordableDrive — Full-Stack Self-Drive Car Rental Platform",
+      "tech": "React 19, TypeScript, Node.js, Express, SQLite, Firebase, Supabase PostgreSQL",
+      "url": "https://github.com/6253365268469/Affortable_website",
+      "bullets": [
+        "Architected a production-style vehicle rental platform serving 6 Bhopal pickup hubs with 12 React screens, 24 UI components, and 58 Express REST API endpoints covering auth, fleet inventory, inquiries, and bookings.",
+        "Engineered 3-layer double-booking prevention combining SQLite transactions, Firestore day-lock documents, and PostgreSQL date-overlap constraints, enforcing server-side pricing and returning 409 Conflict on concurrent clashes.",
+        "Implemented bcryptjs password hashing, HMAC-SHA256 signed sessions, CSRF header guards, 5-attempt admin PIN lockout (429), validated Multer/Supabase image uploads, and WhatsApp/Twilio/Resend notifications."
+      ]
+    },
+    {
+      "name": "Highway Racing — Ultimate Street Racer Challenge",
+      "tech": "HTML5 Canvas, TypeScript, React, Tailwind CSS, PHP 8+ (PDO), MySQL, Web Audio API",
+      "url": "https://highway-racing.ai.studio/",
+      "bullets": [
+        "Developed a 60 FPS delta-time 2D arcade highway racing game supporting desktop keyboard and mobile touch controls across 8 tunable vehicles, 6 progressive highway levels, and tactical power-ups (Shield, Nitro, Magnet).",
+        "Built PHP 8+ PDO prepared-statement APIs and a relational MySQL leaderboard with unique run-token deduplication, automatic player ID generation, and seamless browser local-storage fallback."
+      ]
+    },
+    {
+      "name": "Data Analysis & Relational Database Engineering Lab Suite",
+      "tech": "Python, Pandas, NumPy, MySQL Workbench, SQL (DDL/DML)",
+      "bullets": [
+        "Implemented structured data cleaning, missing-value imputation (isna, dropna, fillna), GroupBy aggregations, and multi-dimensional NumPy array transformations across tabular datasets.",
+        "Executed normalized relational schema creation and manipulation workflows in MySQL Workbench covering DDL (CREATE, ALTER, TRUNCATE, DROP) and transactional DML (INSERT, UPDATE, DELETE) operations."
+      ]
+    }
+  ],
+  "certifications": [
+    "Java Programming — NPTEL (IIT)",
+    "SQL and Relational Databases 101 — IBM",
+    "Python Essentials 1 & Python Essentials 2 — Cisco Networking Academy"
+  ],
+  "languages_spoken": ["Hindi (Native)", "English (Working Proficiency)"]
+}
